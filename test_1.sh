@@ -10,9 +10,11 @@ git branch "base_B"
 
 # set up base_A
 git checkout "base_A"
-"base_A" > code.py
-"base_A" >> code.py
-"base_A" >> code.py
+@(
+  "base_A"
+  "base_A"
+  "base_A"
+) | Set-Content -Path .\code.py -Encoding utf8
 git add .
 git commit -m "Commit on base_A"
 
@@ -21,9 +23,11 @@ git branch "base_A_change_2"
 
 # set up base_B
 git checkout "base_B"
-"base_B" > code.py
-"base_B" >> code.py
-"base_B" >> code.py
+@(
+  "base_B"
+  "base_B"
+  "base_B"
+) | Set-Content -Path .\code.py -Encoding utf8
 git add .
 git commit -m "Commit on base_B"
 
@@ -32,17 +36,21 @@ git branch "base_B_change_2"
 
 # base_A change 1
 git checkout "base_A_change_1"
-"base_A" > code.py
-"base_A" >> code.py
-"base_A_change_1" >> code.py
+@(
+  "base_A"
+  "base_A"
+  "base_A_change_1"
+) | Set-Content -Path .\code.py -Encoding utf8
 git add .
 git commit -m "Commit on base_A_change_1"
 
 # base_B change 1
 git checkout "base_B_change_1"
-"base_B" > code.py
-"base_B" >> code.py
-"base_B_change_1" >> code.py
+@(
+  "base_B"
+  "base_B"
+  "base_B_change_1"
+) | Set-Content -Path .\code.py -Encoding utf8
 git add .
 git commit -m "Commit on base_B_change_1"
 
