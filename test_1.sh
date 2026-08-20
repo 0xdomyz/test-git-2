@@ -1,0 +1,71 @@
+# set up
+git init .
+git add .
+git commit -m "commit on master"
+
+# set up base branches
+git checkout "master"
+git branch "base_A"
+git branch "base_B"
+
+# set up base_A
+git checkout "base_A"
+"base_A" > code.py
+"base_A" >> code.py
+"base_A" >> code.py
+git add .
+git commit -m "Commit on base_A"
+
+git branch "base_A_change_1"
+git branch "base_A_change_2"
+
+# set up base_B
+git checkout "base_B"
+"base_B" > code.py
+"base_B" >> code.py
+"base_B" >> code.py
+git add .
+git commit -m "Commit on base_B"
+
+git branch "base_B_change_1"
+git branch "base_B_change_2"
+
+# base_A change 1
+git checkout "base_A_change_1"
+"base_A" > code.py
+"base_A" >> code.py
+"base_A_change_1" >> code.py
+git add .
+git commit -m "Commit on base_A_change_1"
+
+# base_B change 1
+git checkout "base_B_change_1"
+"base_B" > code.py
+"base_B" >> code.py
+"base_B_change_1" >> code.py
+git add .
+git commit -m "Commit on base_B_change_1"
+
+# view back on master
+git checkout base_A
+git push --set-upstream origin base_A
+git checkout base_A_change_1
+git push --set-upstream origin base_A_change_1
+git checkout base_A_change_2
+git push --set-upstream origin base_A_change_2
+git checkout base_B
+git push --set-upstream origin base_B
+git checkout base_B_change_1
+git push --set-upstream origin base_B_change_1
+git checkout base_B_change_2
+git push --set-upstream origin base_B_change_2
+git checkout master
+git push origin
+
+# reset branches
+# git branch -D base_A
+# git branch -D base_A_change_1
+# git branch -D base_A_change_2
+# git branch -D base_B
+# git branch -D base_B_change_1
+# git branch -D base_B_change_2
