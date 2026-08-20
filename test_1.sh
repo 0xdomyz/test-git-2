@@ -93,3 +93,7 @@ git push origin
 # git branch -D base_B
 # git branch -D base_B_change_1
 # git branch -D base_B_change_2
+
+# check di
+# git diff base_A_change_1..base_B_change_1
+# git diff base_A_change_1...base_B_change_1
