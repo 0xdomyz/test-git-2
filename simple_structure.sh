@@ -90,6 +90,15 @@ git push --set-upstream origin base_B_change_2
 git checkout master
 git push origin
 
+# reset branches
+# git branch -D base_A
+# git branch -D base_A_change_1
+# git branch -D base_A_change_2
+# git branch -D base_B
+# git branch -D base_B_change_1
+# git branch -D base_B_change_2
+
+
 # check diff
 # git diff base_A_change_1..base_B_change_1 -- code.py
 # git diff base_B_change_1..base_A_change_1 -- code.py
