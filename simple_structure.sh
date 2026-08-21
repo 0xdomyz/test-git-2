@@ -49,6 +49,7 @@ git add .
 git commit -m "Commit on base_B"
 
 git checkout "base_A_change_1"
+git merge "base_A"
 @(
   "line"
   "line"
@@ -62,6 +63,7 @@ git add .
 git commit -m "Commit on base_A_change_1"
 
 git checkout "base_B_change_1"
+git merge "base_B"
 @(
   "line"
   "line"
